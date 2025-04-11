@@ -1,0 +1,131 @@
+{
+  "assets": [
+    {
+      "id": "1",
+      "name": "Crypto Punk #3278",
+      "type": "NFT",
+      "image": "https://placehold.co/200x200/3498db/FFFFFF?text=NFT+3278",
+      "price": 2.5,
+      "currency": "ETH",
+      "owner": "0x1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b",
+      "description": "A rare pixelated character NFT from the CryptoPunks collection",
+      "createdAt": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "2",
+      "name": "Bored Ape #1057",
+      "type": "NFT",
+      "image": "https://placehold.co/200x200/e74c3c/FFFFFF?text=NFT+1057",
+      "price": 39.5,
+      "currency": "ETH",
+      "owner": "0xf9a0b8c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1",
+      "description": "A unique digital collectible from the Bored Ape Yacht Club series",
+      "createdAt": "2025-02-03T14:15:00Z"
+    },
+    {
+      "id": "3",
+      "name": "Moonbird #7829",
+      "type": "NFT",
+      "image": "https://placehold.co/200x200/9b59b6/FFFFFF?text=NFT+7829",
+      "price": 8.75,
+      "currency": "ETH",
+      "owner": "0x6d5e4f3a2b1c0d9e8f7a6b5c4d3e2f1a0b9c8d7",
+      "description": "A distinctive owl-themed NFT from the Moonbirds collection",
+      "createdAt": "2025-03-21T09:45:00Z"
+    },
+    {
+      "id": "4",
+      "name": "Azuki #5432",
+      "type": "NFT",
+      "image": "https://placehold.co/200x200/27ae60/FFFFFF?text=NFT+5432",
+      "price": 5.2,
+      "currency": "ETH",
+      "owner": "0x2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1",
+      "description": "An anime-inspired digital collectible from the Azuki collection",
+      "createdAt": "2025-01-30T16:20:00Z"
+    },
+    {
+      "id": "5",
+      "name": "demo 1",
+      "type": "NFT",
+      "image": "https://plus.unsplash.com/premium_photo-1678111481383-f3656415ad58?q=80&w=3087&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "price": 12,
+      "currency": "ETH",
+      "owner": "0xcb3a85396ed1432a53b9bea72bcf9422c9192aea",
+      "description": "This is the demo 1 description",
+      "createdAt": "2025-04-11T15:48:58.623Z"
+    },
+    {
+      "id": "6",
+      "name": "demo2",
+      "type": "NFT",
+      "image": "https://plus.unsplash.com/premium_photo-1690541772579-a0a68ea59b1e?q=80&w=3132&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "price": 10,
+      "currency": "BTC",
+      "owner": "0x257b6e5db15e6bbad2efd3cbf9fb6e4b4fbf03f8",
+      "description": "This is the description of demo 2",
+      "createdAt": "2025-04-11T17:16:51.881Z"
+    },
+    {
+      "id": "7",
+      "name": "demo 3",
+      "type": "Collectible",
+      "image": "https://images.unsplash.com/photo-1727557465879-57115bf9d0cf?q=80&w=2433&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "price": 5,
+      "currency": "USDT",
+      "owner": "0xd9ba848ee7335b5c07cedb01bbf2d1bc34f6d912",
+      "description": "This i sa demo description of the image demo 3",
+      "createdAt": "2025-04-11T17:46:48.816Z"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "tx1",
+      "type": "Sale",
+      "assetId": "1",
+      "from": "0xa1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b",
+      "to": "0x1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b",
+      "price": 2.5,
+      "currency": "ETH",
+      "timestamp": "2025-01-15T10:30:00Z",
+      "blockNumber": 18934567,
+      "txHash": "0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890"
+    },
+    {
+      "id": "tx2",
+      "type": "Mint",
+      "assetId": "2",
+      "from": "0x0000000000000000000000000000000000000000",
+      "to": "0xf9a0b8c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1",
+      "price": 0.1,
+      "currency": "ETH",
+      "timestamp": "2025-02-03T14:15:00Z",
+      "blockNumber": 18956782,
+      "txHash": "0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef"
+    },
+    {
+      "id": "tx3",
+      "type": "Transfer",
+      "assetId": "3",
+      "from": "0x7a6b5c4d3e2f1a0b9c8d7e6f5a4b3c2d1e0f9a8",
+      "to": "0x6d5e4f3a2b1c0d9e8f7a6b5c4d3e2f1a0b9c8d7",
+      "price": 0,
+      "currency": "ETH",
+      "timestamp": "2025-03-21T09:45:00Z",
+      "blockNumber": 19023145,
+      "txHash": "0x90abcdef1234567890abcdef1234567890abcdef1234567890abcdef12345678"
+    },
+    {
+      "id": "tx4",
+      "type": "Bid",
+      "assetId": "4",
+      "from": "0x2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1",
+      "to": "0xb0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9",
+      "price": 5.2,
+      "currency": "ETH",
+      "timestamp": "2025-01-30T16:20:00Z",
+      "blockNumber": 18945623,
+      "txHash": "0x7890abcdef1234567890abcdef1234567890abcdef1234567890abcdef123456"
+    }
+  ]
+}
